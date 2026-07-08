@@ -1,0 +1,6 @@
+{
+  "name": "Kids-CodePlay",
+  "description": "An interactive kids coding learning app landing page with an built-in playable mobile simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
